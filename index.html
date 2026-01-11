@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message for Smrity</title>
+    <style>
+        :root {
+            --primary-pink: #ffafbd;
+            --secondary-pink: #ffc3a0;
+            --text-color: #4a4a4a;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--primary-pink), var(--secondary-pink));
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--text-color);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 90%;
+            width: 400px;
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            margin-top: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #d63384;
+            margin-bottom: 10px;
+        }
+
+        .heart {
+            color: #e74c3c;
+            font-size: 45px;
+            animation: pulse 1.5s infinite;
+        }
+
+        .quote-box {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 5px solid #d63384;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 0 15px 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #d63384;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(214, 51, 132, 0.3);
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 25px;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .bubbles {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        .bubble {
+            position: absolute;
+            bottom: -100px;
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 50%;
+            animation: rise 8s infinite ease-in;
+        }
+
+        @keyframes rise {
+            from { bottom: -100px; transform: translateX(0); }
+            to { bottom: 100vh; transform: translateX(50px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bubbles">
+        <div class="bubble" style="left: 10%; animation-duration: 6s;"></div>
+        <div class="bubble" style="left: 25%; animation-duration: 9s;"></div>
+        <div class="bubble" style="left: 60%; animation-duration: 7s;"></div>
+        <div class="bubble" style="left: 85%; animation-duration: 10s;"></div>
+    </div>
+
+    <div class="container">
+        <div class="heart">♥</div>
+        <h1>Hey Smrity!</h1>
+        <p>Anirudhha wanted you to know that you are incredible, and this "cloudy" feeling is only temporary.</p>
+        
+        <div class="quote-box">
+            "You are braver than you believe, stronger than you seem, and smarter than you think." <br>
+            — <strong>A.A. Milne</strong>
+        </div>
+
+        <div class="quote-box">
+            "Every day may not be good, but there is something good in every day." <br>
+            — <strong>Alice Morse Earle</strong>
+        </div>
+
+        <p>Take a deep breath and listen to this special song for you:</p>
+
+        <a href="https://www.youtube.com/watch?v=ZbZSe6N_BXs" target="_blank" class="btn">Musical Hug for Smrity 🎵</a>
+        
+        <p style="margin-top: 25px; font-size: 0.8rem; color: #777;">
+            (Turn your volume up!)
+        </p>
+    </div>
+
+    <footer>
+        Made with ✨ by <strong>Anirudhha</strong> for <strong>Smr
+    
+  </body>
+  
+</html>
